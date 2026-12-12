@@ -1,0 +1,29 @@
+[
+  {
+    "service": "market-data-ingestor",
+    "status": "degraded",
+    "owner": "quant-platform",
+    "last_deploy": "2026-12-12T08:40:00Z",
+    "error_rate": 0.083,
+    "p95_latency_ms": 1840,
+    "summary": "Upstream market-data provider is timing out during the morning batch."
+  },
+  {
+    "service": "portfolio-feature-api",
+    "status": "healthy",
+    "owner": "ml-platform",
+    "last_deploy": "2026-12-11T16:20:00Z",
+    "error_rate": 0.002,
+    "p95_latency_ms": 118,
+    "summary": "Feature reads are within the normal operating range."
+  },
+  {
+    "service": "document-rag-api",
+    "status": "healthy",
+    "owner": "applied-ai",
+    "last_deploy": "2026-12-10T12:05:00Z",
+    "error_rate": 0.006,
+    "p95_latency_ms": 410,
+    "summary": "Retrieval and answer generation are operating normally."
+  }
+]

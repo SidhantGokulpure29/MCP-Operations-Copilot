@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+data/copilot.db
+data/tickets.json
+dist/
+.DS_Store
